@@ -11,7 +11,7 @@ export const COMPANIES = [
 
 export const PERSONAL_INFO = {
   name: "Kevin López",
-  role: "Full-Stack Developer | React, React Native, TypeScript, Laravel & Node.js",
+  role: "Full-Stack Engineer · React/Next.js · AWS · AI",
   bio: "I am a Full-Stack developer with a passion for creating beautiful responsive websites. I have a passion for learning new technologies and practicing by doing projects; I am dedicated to building robust and scalable web applications.",
   experience: "4+ years of professional experience",
   freelance: "Freelance",
@@ -29,14 +29,15 @@ export const DATA = {
   en: {
     navbar: {
       home: "Home",
-      about: "Experience",
+      about: "About",
+      experience: "Experience",
       projects: "Selected Work",
       skills: "Technical Strengths",
       tech: "Portfolio",
       contact: "Contact",
     },
     hero: {
-      role: "Full-Stack Developer | React, React Native, TypeScript, Laravel & Node.js",
+      role: "Full-Stack Engineer · React/Next.js · AWS · AI",
       greeting: "Hi, I'm",
       description: "I build cross-platform mobile apps and scalable web systems with React Native, JavaScript/TypeScript, Laravel, and modern frontend frameworks.\n\nI focus on clean architecture, performance, and business impact—shipping production-ready solutions for real users while collaborating across design, backend, and product teams.",
       ctaProject: "View Projects",
@@ -337,14 +338,15 @@ export const DATA = {
   es: {
     navbar: {
       home: "Inicio",
-      about: "Experiencia",
+      about: "Acerca de mí",
+      experience: "Experiencia",
       projects: "Trabajo Seleccionado",
       skills: "Fortalezas Técnicas",
       tech: "Portafolio",
       contact: "Contacto",
     },
     hero: {
-      role: "Desarrollador Mobile y Full-Stack",
+      role: "Ingeniero Full-Stack · React/Next.js · AWS · IA",
       greeting: "Hola, soy",
       description: "Construyo aplicaciones móviles multiplataforma y sistemas web escalables con React Native, JavaScript/TypeScript, Laravel y frameworks frontend modernos.\n\nMe enfoco en arquitectura limpia, rendimiento e impacto de negocio, entregando soluciones listas para producción en colaboración con equipos de diseño, backend y producto.",
       ctaProject: "Ver Proyectos",

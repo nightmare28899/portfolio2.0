@@ -31,7 +31,9 @@ export default function Hero() {
                         <span className="text-xs md:text-sm px-3 py-1 rounded-full bg-violet-500/15 border border-violet-400/30 text-violet-300">Bilingual collaboration (ES/EN)</span>
                     </div>
                     <h1 className="text-4xl md:text-6xl font-bold mb-4 leading-tight">
-                        Full-Stack Developer building production-ready web and mobile applications
+                        {language === "en"
+                            ? "Full-Stack Engineer · React/Next.js · AWS · AI"
+                            : "Ingeniero Full-Stack · React/Next.js · AWS · IA"}
                     </h1>
                     <h2 className="text-xl md:text-2xl mb-4 text-transparent bg-clip-text bg-linear-to-r from-primary to-accent font-semibold">
                         {PERSONAL_INFO.name}

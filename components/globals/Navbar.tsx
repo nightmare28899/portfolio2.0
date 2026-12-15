@@ -16,6 +16,7 @@ export default function Navbar() {
     const navLinks = [
         { name: t.navbar.home, href: "#hero" },
         { name: t.navbar.about, href: "#about" },
+        { name: t.navbar.experience, href: "#experience" },
         { name: t.navbar.skills, href: "#skills" },
         { name: t.navbar.projects, href: "#projects" },
         { name: t.navbar.tech, href: "#tech-infrastructure" },
