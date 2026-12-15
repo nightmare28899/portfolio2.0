@@ -11,7 +11,7 @@ export const COMPANIES = [
 
 export const PERSONAL_INFO = {
   name: "Kevin López",
-  role: "AI Developer | Full-Stack Engineering, React, Next.js & TypeScript",
+  role: "Full-Stack Engineer · React/Next.js · AWS · AI",
   bio: "AI-oriented Full-Stack Developer who uses GPT-5, Claude Sonnet, ChatGPT, Cursor, Codex and other coding agents as engineering multipliers—while verifying assumptions, reviewing generated code, and shipping maintainable production software.",
   experience: "4+ years of professional experience",
   freelance: "Freelance",
@@ -36,9 +36,9 @@ export const DATA = {
       contact: "Contact",
     },
     hero: {
-      role: "AI Developer | Full-Stack Engineering, React, Next.js & TypeScript",
+      role: "Full-Stack Engineer · React/Next.js · AWS · AI",
       greeting: "Hello, I'm",
-      headline: "Full-Stack Developer building production-ready web and mobile applications",
+      headline: "Full-Stack Engineer · React/Next.js · AWS · AI",
       description: "I use AI coding agents as a practical engineering multiplier: understanding existing codebases, planning changes, generating and reviewing code, investigating bugs, and shipping reliable end-to-end features.\n\nMy foundation is full-stack development with React, Next.js, TypeScript, REST APIs, SQL, Laravel, Node.js, and React Native, with a focus on clean architecture, testing, performance, and maintainability.",
       highlights: ["Remote-ready", "4+ years", "ES/EN"],
       ctaHire: "Hire Me",
@@ -181,7 +181,7 @@ export const DATA = {
           img3: assetUrl("images/talentonet/redaguilapp/redaguila3.webp"),
           img4: assetUrl("images/talentonet/redaguilapp/redaguila4.webp"),
           title: "RedÁguila",
-          description: "I contributed to the development and maintenance of a production web application, working on multiple modules, fixing bugs, and ensuring long-term stability. My responsibilities included feature development, bug fixing, and code reviews, maintaining high code quality standards across the team. I actively collaborated with other developers to ensure clean, maintainable, and scalable solutions. Additionally, we held regular meetings with stakeholders and clients to present progress, gather feedback, and refine new requirements. The client’s ecosystem consists of three different applications; however, for confidentiality reasons, only the publicly available application can be showcased in this portfolio.",
+          description: "I contributed across both frontend and backend work for a production web application, developing and maintaining multiple modules, fixing bugs, and ensuring long-term stability. My responsibilities included feature development, bug fixing, code reviews, and collaboration with backend engineers to keep the system clean, maintainable, and scalable. Additionally, we held regular meetings with stakeholders and clients to present progress, gather feedback, and refine new requirements. The client’s ecosystem consists of three different applications; however, for confidentiality reasons, only the publicly available application can be showcased in this portfolio.",
           longDescription: "RedÁguila is the definitive mobile experience for Club América fans, designed to deepen the connection between the team and its supporters. Beyond standard news and updates, the app offers a gamified ecosystem where user engagement—watching videos, attending matches, and participating in trivia—translates into loyalty points. These points can be redeemed for exclusive rewards, creating a tangible value exchange. The app handles high traffic during match days and integrates real-time data updates, requiring a robust and optimized frontend architecture.",
           role: "Lead Front-End Engineer",
           responsibilities: [
@@ -202,7 +202,7 @@ export const DATA = {
           img: assetUrl("images/government/ingresos-propios-2.0/ingresos-propios-login.png"),
           img2: assetUrl("images/government/ingresos-propios-2.0/ingresos-propios-home.png"),
           title: "Ingresos Propios",
-          description: "A government platform designed to manage public institutions in the state of Michoacán, providing detailed reporting and statistical insights on operational costs and revenue generated through institutional registrations.",
+          description: "A government platform where I contributed across frontend and backend workflows to manage public institutions in the state of Michoacán, providing detailed reporting and statistical insights on operational costs and revenue generated through institutional registrations.",
           longDescription: "Ingresos Propios is a critical government platform that streamlines the financial management of public institutions in Michoacán. It replaces legacy manual processes with a centralized digital system for tracking revenue, expenses, and budget allocation. The dashboard provides real-time visualization of financial data, enabling decision-makers to audit and analyze institutional performance with valid, granular data. Security and data integrity were paramount in its design.",
           role: "Full-Stack Developer",
           responsibilities: [
@@ -226,7 +226,7 @@ export const DATA = {
           img5: assetUrl("images/government/data-datos-gratis/admin-dashboard/01-student-requests-table.png"),
           img6: assetUrl("images/government/data-datos-gratis/admin-dashboard/03-update-request-status-modal.png"),
           title: "D4TA - Datos Gratis",
-          description: "Government web platform for managing student applications to a free 4 GB monthly data program, with identity validation and institution-level approval workflows.",
+          description: "Government web platform where I worked across frontend and backend workflows to manage student applications to a free 4 GB monthly data program, with identity validation and institution-level approval workflows.",
           longDescription: "D4TA - Datos Gratis is a government initiative created to support students with a free 4 GB monthly data package for personal use. Students apply using CURP and school enrollment ID (matrícula), and the system validates that information before creating an application. Each successful registration generates a unique key that the student shares with their institution director to continue the process. Directors can review requests, while final lifecycle updates (approved/rejected/status changes) are restricted to superuser roles to preserve governance, auditability, and data integrity.",
           role: "Front-End Architect & Lead Developer",
           responsibilities: [
@@ -251,7 +251,7 @@ export const DATA = {
           img4: assetUrl("images/government/padron-beneficiarios/04-padron-programa-lista.png"),
           img5: assetUrl("images/government/padron-beneficiarios/05-reporte-graficas-aprobadas.png"),
           title: "Padrón de beneficiarios",
-          description: "Government platform designed to centralize and govern the full beneficiary lifecycle across all operational modules shown in the left sidebar, from intake to reporting and oversight.",
+          description: "Government platform where I contributed across frontend and backend workflows to centralize and govern the full beneficiary lifecycle across all operational modules shown in the left sidebar, from intake to reporting and oversight.",
           longDescription: "Padrón de beneficiarios is a government operations platform that consolidates every critical process required to manage social-program beneficiaries with traceability and control. Through the modules exposed in the left sidebar, teams can handle beneficiary onboarding, personal and documentary validation, program catalog and assignment, eligibility review, status transitions, disbursement monitoring, and analytical reporting in one governed workflow. The platform is built to reduce duplicate records, standardize inter-department coordination, and provide decision-makers with an auditable, real-time operational view of program execution.",
           role: "Front-End Architect & Full-Stack Contributor",
           responsibilities: [
@@ -274,7 +274,7 @@ export const DATA = {
           img5: assetUrl("images/talentonet/simonapp/simon5.webp"),
           img6: assetUrl("images/talentonet/simonapp/simon6.webp"),
           title: "SIMON",
-          description: "SIMON is an application that allows our customers to review their usage and make payments.",
+          description: "SIMON is an application where I contributed across frontend and backend integrations so customers can review their usage and make payments.",
           longDescription: "SIMON is a comprehensive utility management app designed for ease of use and reliability. It allows customers to manage their accounts, view consumption history, and securely pay bills. The app focuses on cross-platform compatibility, delivering a native-like experience on both iOS and Android from a single codebase. Key features include push notifications for bill alerts, offline mode for viewing past data, and secure payment gateway integration.",
           role: "Frontend Developer",
           responsibilities: [
@@ -339,7 +339,7 @@ export const DATA = {
     },
     footer: {
       rights: "All rights reserved.",
-      role: "Software Engineer"
+      role: "Full-Stack Engineer · React/Next.js · AWS · AI"
     }
   },
   es: {
@@ -352,9 +352,9 @@ export const DATA = {
       contact: "Contacto",
     },
     hero: {
-      role: "Desarrollador Mobile y Full-Stack",
+      role: "Ingeniero Full-Stack · React/Next.js · AWS · IA",
       greeting: "Hola, soy",
-      headline: "Desarrollador Full-Stack creando aplicaciones web y móviles listas para producción",
+      headline: "Ingeniero Full-Stack · React/Next.js · AWS · IA",
       description: "Construyo apps móviles rápidas y plataformas web escalables con arquitectura limpia, buena UX e impacto de negocio medible.",
       highlights: ["Remoto", "4+ años", "ES/EN"],
       ctaHire: "Contrátame",
@@ -497,7 +497,7 @@ export const DATA = {
           img3: assetUrl("images/talentonet/redaguilapp/redaguila3.webp"),
           img4: assetUrl("images/talentonet/redaguilapp/redaguila4.webp"),
           title: "RedÁguila",
-          description: "Contribuí al desarrollo y mantenimiento de una aplicación web en producción, trabajando en múltiples módulos, corrigiendo errores y asegurando la estabilidad a largo plazo. Mis responsabilidades incluyeron el desarrollo de funcionalidades, corrección de errores y revisiones de código, manteniendo altos estándares de calidad de código en todo el equipo. Colaboré activamente con otros desarrolladores para asegurar soluciones limpias, mantenibles y escalables. Además, mantuvimos reuniones regulares con las partes interesadas y clientes para presentar avances, recopilar comentarios y refinar nuevos requisitos. El ecosistema del cliente consta de tres aplicaciones diferentes; sin embargo, por razones de confidencialidad, solo la aplicación disponible públicamente puede mostrarse en este portafolio.",
+          description: "Contribuí tanto en frontend como en backend al desarrollo y mantenimiento de una aplicación web en producción, trabajando en múltiples módulos, corrigiendo errores y asegurando la estabilidad a largo plazo. Mis responsabilidades incluyeron desarrollo de funcionalidades, corrección de errores, revisiones de código y colaboración con ingeniería backend para mantener soluciones limpias, mantenibles y escalables. Además, mantuvimos reuniones regulares con las partes interesadas y clientes para presentar avances, recopilar comentarios y refinar nuevos requisitos. El ecosistema del cliente consta de tres aplicaciones diferentes; sin embargo, por razones de confidencialidad, solo la aplicación disponible públicamente puede mostrarse en este portafolio.",
           longDescription: "RedÁguila es la experiencia móvil definitiva para los fanáticos del Club América, diseñada para profundizar la conexión entre el equipo y sus seguidores. Más allá de noticias y actualizaciones estándar, la aplicación ofrece un ecosistema gamificado donde la participación del usuario—ver videos, asistir a partidos y participar en trivias—se traduce en puntos de lealtad. Estos puntos pueden canjearse por recompensas exclusivas, creando un intercambio de valor tangible. La aplicación maneja alto tráfico durante los días de partido e integra actualizaciones de datos en tiempo real, requiriendo una arquitectura frontend robusta y optimizada.",
           role: "Ingeniero Front-End Líder",
           responsibilities: [
@@ -517,7 +517,7 @@ export const DATA = {
           img: assetUrl("images/government/ingresos-propios-login.png"),
           img2: assetUrl("images/government/ingresos-propios-home.png"),
           title: "Ingresos Propios",
-          description: "Una plataforma gubernamental diseñada para administrar las instituciones públicas del estado de Michoacán, proporcionando reportes detallados y análisis estadísticos sobre los costos operativos y los ingresos generados a través de los procesos de inscripción institucional.",
+          description: "Una plataforma gubernamental en la que contribuí en frontend y backend para administrar las instituciones públicas del estado de Michoacán, proporcionando reportes detallados y análisis estadísticos sobre los costos operativos y los ingresos generados a través de los procesos de inscripción institucional.",
           longDescription: "Ingresos Propios es una plataforma gubernamental crítica que agiliza la gestión financiera de las instituciones públicas en Michoacán. Reemplaza los procesos manuales heredados por un sistema digital centralizado para el seguimiento de ingresos, gastos y asignación presupuestaria. El panel proporciona visualización en tiempo real de datos financieros, permitiendo a los tomadores de decisiones auditar y analizar el desempeño institucional con datos válidos y granulares. La seguridad y la integridad de los datos fueron primordiales en su diseño.",
           role: "Desarrollador Full-Stack",
           responsibilities: [
@@ -541,7 +541,7 @@ export const DATA = {
           img5: assetUrl("images/government/data-datos-gratis/admin-dashboard/01-student-requests-table.png"),
           img6: assetUrl("images/government/data-datos-gratis/admin-dashboard/03-update-request-status-modal.png"),
           title: "D4TA - Datos Gratis",
-          description: "Plataforma web gubernamental para gestionar solicitudes estudiantiles de un programa gratuito de 4 GB mensuales, con validación de identidad y flujos de aprobación institucional.",
+          description: "Plataforma web gubernamental en la que trabajé en frontend y backend para gestionar solicitudes estudiantiles de un programa gratuito de 4 GB mensuales, con validación de identidad y flujos de aprobación institucional.",
           longDescription: "D4TA - Datos Gratis es una iniciativa del gobierno para apoyar a estudiantes con un paquete mensual gratuito de 4 GB para uso personal. El estudiante se registra con CURP y matrícula escolar, y el sistema valida la información antes de generar la solicitud. Al completar el proceso, se entrega una clave única que el estudiante comparte con el director de su institución para continuar el trámite. Los directores pueden revisar las solicitudes, y los cambios finales de estatus (aprobado/rechazado/actualizaciones) quedan restringidos a roles superusuario para asegurar gobernanza, trazabilidad e integridad de los datos.",
           role: "Arquitecto Front-End y Desarrollador Líder",
           responsibilities: [
@@ -566,7 +566,7 @@ export const DATA = {
           img4: assetUrl("images/government/padron-beneficiarios/04-padron-programa-lista.png"),
           img5: assetUrl("images/government/padron-beneficiarios/05-reporte-graficas-aprobadas.png"),
           title: "Padrón de beneficiarios",
-          description: "Plataforma gubernamental diseñada para centralizar y gobernar el ciclo completo del beneficiario en todos los módulos operativos del sidebar izquierdo, desde el alta hasta la supervisión y reporteo.",
+          description: "Plataforma gubernamental en la que contribuí en frontend y backend para centralizar y gobernar el ciclo completo del beneficiario en todos los módulos operativos del sidebar izquierdo, desde el alta hasta la supervisión y reporteo.",
           longDescription: "Padrón de beneficiarios es una plataforma operativa de gobierno que consolida en un solo sistema todos los procesos críticos para administrar beneficiarios de programas sociales con trazabilidad y control. A través de los módulos visibles en el sidebar izquierdo, los equipos pueden gestionar alta de beneficiarios, validación personal y documental, catálogo y asignación a programas, revisión de elegibilidad, cambios de estatus, monitoreo de dispersiones y reportes analíticos bajo un flujo gobernado. La plataforma está orientada a reducir duplicidades, estandarizar la coordinación entre áreas y ofrecer a los tomadores de decisión una vista operativa auditable y en tiempo real sobre la ejecución de los programas.",
           role: "Arquitecto Front-End y Colaborador Full-Stack",
           responsibilities: [
@@ -589,7 +589,7 @@ export const DATA = {
           img5: assetUrl("images/talentonet/simonapp/simon5.webp"),
           img6: assetUrl("images/talentonet/simonapp/simon6.webp"),
           title: "SIMON",
-          description: "SIMON, es una aplicación que permite a nuestros clientes revisar sus consumos y realizar pagos.",
+          description: "SIMON es una aplicación en la que contribuí en frontend y backend para que nuestros clientes revisen sus consumos y realicen pagos.",
           longDescription: "SIMON es una aplicación integral de gestión de servicios públicos diseñada para facilitar su uso y fiabilidad. Permite a los clientes administrar sus cuentas, ver el historial de consumo y pagar facturas de forma segura. La aplicación se centra en la compatibilidad multiplataforma, ofreciendo una experiencia nativa tanto en iOS como en Android desde una única base de código. Las características clave incluyen notificaciones push para alertas de facturas, modo fuera de línea para ver datos pasados e integración segura de pasarela de pagos.",
           role: "Desarrollador Frontend",
           responsibilities: [
@@ -654,7 +654,7 @@ export const DATA = {
     },
     footer: {
       rights: "Todos los derechos reservados.",
-      role: "Ingeniero de Software"
+      role: "Ingeniero Full-Stack · React/Next.js · AWS · IA"
     }
   }
 };

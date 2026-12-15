@@ -8,7 +8,7 @@ import { useLanguage } from "@/context/LanguageContext";
 import { ProjectItem } from "@/lib/types";
 
 export default function Projects() {
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
     const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
 
     const featuredProjects = t.projects.items;
@@ -24,7 +24,7 @@ export default function Projects() {
                     className="text-center mb-16"
                 >
                     <h2 className="text-4xl font-bold mb-4">{t.projects.title}</h2>
-                    <p className="text-gray-400 max-w-2xl mx-auto mb-6">High-impact projects focused on mobile UX, scalable architecture, and production reliability.</p>
+                    <p className="text-gray-400 max-w-2xl mx-auto mb-6">{language === "es" ? "Proyectos enfocados en UX móvil, arquitectura escalable y confiabilidad en producción." : "Projects focused on mobile UX, scalable architecture, and production reliability."}</p>
                     <div className="w-20 h-1 bg-accent mx-auto rounded-full" />
                 </motion.div>
 

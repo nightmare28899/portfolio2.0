@@ -15,7 +15,7 @@ interface ProjectDetailModalProps {
 }
 
 export default function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps) {
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
     const images = [
         project.img,
         project.img2,
@@ -26,6 +26,11 @@ export default function ProjectDetailModal({ project, onClose }: ProjectDetailMo
     ].filter(Boolean) as string[];
 
     const [currentImageIndex, setCurrentImageIndex] = useState(0);
+    const isSpanish = language === "es";
+    const labels = isSpanish
+        ? { problem: "Problema", role: "Mi rol", stack: "Stack completo", impact: "Impacto", backend: "Backend / arquitectura", links: "Enlaces", privateProject: "Proyecto privado / gubernamental", viewCode: "Ver código", liveDemo: "Demo" }
+        : { problem: "Problem", role: "My role", stack: "Full stack", impact: "Impact", backend: "Backend / architecture", links: "Links", privateProject: "Private / government project", viewCode: "View code", liveDemo: "Live demo" };
+    const hasBackend = project.backendArchitecture || project.type === "web" || /api|backend|full-stack|pagos|payments|gateway/i.test(`${project.description} ${project.longDescription} ${project.role}`);
 
     useEffect(() => {
         document.body.style.overflow = "hidden";
@@ -61,6 +66,7 @@ export default function ProjectDetailModal({ project, onClose }: ProjectDetailMo
             >
                 <button
                     onClick={onClose}
+                    aria-label={isSpanish ? "Cerrar detalles del proyecto" : "Close project details"}
                     className="absolute top-4 right-4 z-20 p-2 bg-black/50 hover:bg-black/70 rounded-full text-white/70 hover:text-white transition-colors"
                 >
                     <X size={20} />
@@ -91,12 +97,14 @@ export default function ProjectDetailModal({ project, onClose }: ProjectDetailMo
                             <>
                                 <button
                                     onClick={prevImage}
+                                    aria-label={isSpanish ? "Imagen anterior" : "Previous image"}
                                     className="absolute left-4 top-1/2 -translate-y-1/2 p-2 bg-black/50 hover:bg-primary/80 rounded-full text-white transition-colors"
                                 >
                                     <ChevronLeft size={20} />
                                 </button>
                                 <button
                                     onClick={nextImage}
+                                    aria-label={isSpanish ? "Siguiente imagen" : "Next image"}
                                     className="absolute right-4 top-1/2 -translate-y-1/2 p-2 bg-black/50 hover:bg-primary/80 rounded-full text-white transition-colors"
                                 >
                                     <ChevronRight size={20} />
@@ -112,6 +120,7 @@ export default function ProjectDetailModal({ project, onClose }: ProjectDetailMo
                                 <button
                                     key={idx}
                                     onClick={() => setCurrentImageIndex(idx)}
+                                    aria-label={`${isSpanish ? "Ver imagen" : "View image"} ${idx + 1}`}
                                     className={`relative w-16 h-12 rounded-md overflow-hidden shrink-0 border-2 transition-colors ${idx === currentImageIndex ? 'border-primary' : 'border-transparent opacity-50 hover:opacity-100'}`}
                                 >
                                     <Image
@@ -141,7 +150,8 @@ export default function ProjectDetailModal({ project, onClose }: ProjectDetailMo
                                         href={project.github}
                                         target="_blank"
                                         className="p-2 bg-white/5 hover:bg-white/10 rounded-lg text-white transition-colors"
-                                        title="View Code"
+                                        title={labels.viewCode}
+                                        aria-label={labels.viewCode}
                                     >
                                         <Github size={20} />
                                     </Link>
@@ -151,7 +161,8 @@ export default function ProjectDetailModal({ project, onClose }: ProjectDetailMo
                                         href={project.demo}
                                         target="_blank"
                                         className="p-2 bg-primary hover:bg-primary/80 rounded-lg text-white transition-colors"
-                                        title="Live Demo"
+                                        title={labels.liveDemo}
+                                        aria-label={labels.liveDemo}
                                     >
                                         <ExternalLink size={20} />
                                     </Link>
@@ -161,7 +172,7 @@ export default function ProjectDetailModal({ project, onClose }: ProjectDetailMo
                     </div>
 
                     <div className="mb-8">
-                        <h3 className="text-sm uppercase tracking-wider text-gray-500 mb-3 font-semibold">{t.projects.technologies}</h3>
+                        <h3 className="text-sm uppercase tracking-wider text-gray-500 mb-3 font-semibold">{labels.stack}</h3>
                         <div className="flex flex-wrap gap-2">
                             {(project.techStack || project.tags).map((tech) => (
                                 <span
@@ -177,9 +188,26 @@ export default function ProjectDetailModal({ project, onClose }: ProjectDetailMo
 
                     <div className="space-y-6 text-gray-300 leading-relaxed">
                         <div>
-                            <h3 className="text-sm uppercase tracking-wider text-gray-500 mb-2 font-semibold">{t.projects.overview}</h3>
+                            <h3 className="text-sm uppercase tracking-wider text-gray-500 mb-2 font-semibold">{labels.problem}</h3>
                             <p>{project.longDescription || project.description}</p>
                         </div>
+
+                        <div>
+                            <h3 className="text-sm uppercase tracking-wider text-gray-500 mb-2 font-semibold">{labels.role}</h3>
+                            <p>{project.role || "[TODO: describe your role]"}</p>
+                        </div>
+
+                        <div>
+                            <h3 className="text-sm uppercase tracking-wider text-gray-500 mb-2 font-semibold">{labels.impact}</h3>
+                            <p>{project.impact || "[TODO: add measurable impact without inventing numbers]"}</p>
+                        </div>
+
+                        {hasBackend && (
+                            <div>
+                                <h3 className="text-sm uppercase tracking-wider text-gray-500 mb-2 font-semibold">{labels.backend}</h3>
+                                <p>{project.backendArchitecture || "[TODO: describe the backend, API, database, and architecture responsibilities]"}</p>
+                            </div>
+                        )}
 
                         {project.responsibilities && project.responsibilities.length > 0 && (
                             <div>
@@ -194,6 +222,11 @@ export default function ProjectDetailModal({ project, onClose }: ProjectDetailMo
                                 </ul>
                             </div>
                         )}
+                    </div>
+                    <div className="mt-6 flex flex-wrap gap-3 text-sm">
+                        {project.demo && <Link className="text-primary hover:underline" href={project.demo} target="_blank" rel="noreferrer">{labels.links}: {labels.liveDemo}</Link>}
+                        {project.github && <Link className="text-primary hover:underline" href={project.github} target="_blank" rel="noreferrer">{labels.links}: GitHub</Link>}
+                        {!project.demo && !project.github && <span className="text-gray-400">{labels.privateProject}</span>}
                     </div>
                 </div>
             </motion.div>

@@ -34,6 +34,7 @@ export default function CompanyCarousel() {
                     {[...COMPANIES, ...COMPANIES, ...COMPANIES].map((company, index) => (
                         <div
                             key={`${company.name}-${index}`}
+                            aria-hidden={index >= COMPANIES.length}
                             className="relative w-40 h-20 grayscale hover:grayscale-0 transition-all duration-300 opacity-60 hover:opacity-100 shrink-0 flex items-center justify-center p-4"
                         >
                             <Image
