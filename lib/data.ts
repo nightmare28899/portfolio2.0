@@ -12,7 +12,7 @@ export const COMPANIES = [
 export const PERSONAL_INFO = {
   name: "Kevin López",
   role: "Full-Stack Engineer · React/Next.js · AWS · AI",
-  bio: "I am a Full-Stack developer with a passion for creating beautiful responsive websites. I have a passion for learning new technologies and practicing by doing projects; I am dedicated to building robust and scalable web applications.",
+  bio: "AI-oriented Full-Stack Developer who uses GPT-5, Claude Sonnet, ChatGPT, Cursor, Codex and other coding agents as engineering multipliers—while verifying assumptions, reviewing generated code, and shipping maintainable production software.",
   experience: "4+ years of professional experience",
   freelance: "Freelance",
   available: "Available",
@@ -21,16 +21,15 @@ export const PERSONAL_INFO = {
   github: "https://github.com/nightmare28899",
   linkedin: "https://linkedin.com/in/kevinlg-dev",
   profileImage: assetUrl("images/profile/profile.png"),
-  resumeEn: assetUrl("cv/CV_KLG.pdf"),
-  resumeEs: assetUrl("cv/CV_KLG_SPANISH.pdf"),
+  resumeEn: assetUrl("cv/CV_KLG_AI_Developer.pdf"),
+  resumeEs: assetUrl("cv/CV_KLG_AI_Developer.pdf"),
 };
 
 export const DATA = {
   en: {
     navbar: {
       home: "Home",
-      about: "About",
-      experience: "Experience",
+      about: "Experience",
       projects: "Selected Work",
       skills: "Technical Strengths",
       tech: "Portfolio",
@@ -38,8 +37,11 @@ export const DATA = {
     },
     hero: {
       role: "Full-Stack Engineer · React/Next.js · AWS · AI",
-      greeting: "Hi, I'm",
-      description: "I build cross-platform mobile apps and scalable web systems with React Native, JavaScript/TypeScript, Laravel, and modern frontend frameworks.\n\nI focus on clean architecture, performance, and business impact—shipping production-ready solutions for real users while collaborating across design, backend, and product teams.",
+      greeting: "Hello, I'm",
+      headline: "Full-Stack Engineer · React/Next.js · AWS · AI",
+      description: "I use AI coding agents as a practical engineering multiplier: understanding existing codebases, planning changes, generating and reviewing code, investigating bugs, and shipping reliable end-to-end features.\n\nMy foundation is full-stack development with React, Next.js, TypeScript, REST APIs, SQL, Laravel, Node.js, and React Native, with a focus on clean architecture, testing, performance, and maintainability.",
+      highlights: ["Remote-ready", "4+ years", "ES/EN"],
+      ctaHire: "Hire Me",
       ctaProject: "View Projects",
       ctaCV: "Download CV",
       techTitle: "Modern Tech",
@@ -47,8 +49,8 @@ export const DATA = {
     },
     about: {
       title: "Experience Snapshot",
-      role: "Full-Stack Developer",
-      description: "Full-Stack Developer with a strong Front-End focus, experienced in leading and structuring scalable front-end solutions for real-world products. I focus on clean architecture, performance optimization, and long-term maintainability, contributing not only with code but also with technical decision-making and team collaboration.",
+      role: "AI Developer | Full-Stack Engineer",
+      description: "AI-oriented Full-Stack Developer with strong Front-End foundations and practical experience using AI coding agents throughout the software lifecycle: codebase discovery, solution design, implementation, debugging, refactoring, testing, and delivery.",
       experience: "4+ years of professional experience",
       experienceLabel: "Experience",
       freelance: "Freelance",
@@ -293,6 +295,11 @@ export const DATA = {
     contact: {
       title: "Contact",
       subtitle: "Open to remote full-time opportunities. Response time: within 24 hours.",
+      availability: "Open to remote full-time opportunities as a Full-Stack Developer.",
+      contactMe: "Contact Me",
+      downloadResume: "Download Resume",
+      linkedin: "LinkedIn",
+      github: "GitHub",
       name: "Name",
       namePlaceholder: "John Doe",
       email: "Email",
@@ -338,8 +345,7 @@ export const DATA = {
   es: {
     navbar: {
       home: "Inicio",
-      about: "Acerca de mí",
-      experience: "Experiencia",
+      about: "Experiencia",
       projects: "Trabajo Seleccionado",
       skills: "Fortalezas Técnicas",
       tech: "Portafolio",
@@ -348,7 +354,10 @@ export const DATA = {
     hero: {
       role: "Ingeniero Full-Stack · React/Next.js · AWS · IA",
       greeting: "Hola, soy",
-      description: "Construyo aplicaciones móviles multiplataforma y sistemas web escalables con React Native, JavaScript/TypeScript, Laravel y frameworks frontend modernos.\n\nMe enfoco en arquitectura limpia, rendimiento e impacto de negocio, entregando soluciones listas para producción en colaboración con equipos de diseño, backend y producto.",
+      headline: "Ingeniero Full-Stack · React/Next.js · AWS · IA",
+      description: "Construyo apps móviles rápidas y plataformas web escalables con arquitectura limpia, buena UX e impacto de negocio medible.",
+      highlights: ["Remoto", "4+ años", "ES/EN"],
+      ctaHire: "Contrátame",
       ctaProject: "Ver Proyectos",
       ctaCV: "Descargar CV",
       techTitle: "Tecnología Moderna",
@@ -601,6 +610,11 @@ export const DATA = {
     contact: {
       title: "Contacto",
       subtitle: "Abierto a oportunidades remotas full-time. Tiempo de respuesta: dentro de 24 horas.",
+      availability: "Disponible para oportunidades remotas de tiempo completo como Full-Stack Developer.",
+      contactMe: "Contáctame",
+      downloadResume: "Descargar CV",
+      linkedin: "LinkedIn",
+      github: "GitHub",
       name: "Nombre",
       namePlaceholder: "Juan Pérez",
       email: "Correo",
