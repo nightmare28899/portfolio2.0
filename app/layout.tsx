@@ -7,17 +7,17 @@ import ScrollToTop from "@/components/ui/ScrollToTop";
 import LanguageDocument from "@/components/ui/LanguageDocument";
 
 export const metadata: Metadata = {
-  title: "Full-Stack Engineer · React/Next.js · AWS · AI",
-  description: "Kevin López González — Full-Stack Engineer focused on React, Next.js, AWS, and AI.",
+  title: "Kevin López González · Product Owner & Full-Stack Engineer",
+  description: "Kevin López González — Product Owner and Full-Stack Engineer leading digital products, development teams, and production software.",
   openGraph: {
-    title: "Full-Stack Engineer · React/Next.js · AWS · AI",
-    description: "Kevin López González — Full-Stack Engineer focused on React, Next.js, AWS, and AI.",
+    title: "Kevin López González · Product Owner & Full-Stack Engineer",
+    description: "Kevin López González — Product Owner and Full-Stack Engineer leading digital products, development teams, and production software.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Full-Stack Engineer · React/Next.js · AWS · AI",
-    description: "Kevin López González — Full-Stack Engineer focused on React, Next.js, AWS, and AI.",
+    title: "Kevin López González · Product Owner & Full-Stack Engineer",
+    description: "Kevin López González — Product Owner and Full-Stack Engineer leading digital products, development teams, and production software.",
   },
 };
 

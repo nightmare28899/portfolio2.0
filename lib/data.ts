@@ -11,8 +11,8 @@ export const COMPANIES = [
 
 export const PERSONAL_INFO = {
   name: "Kevin López",
-  role: "Full-Stack Engineer · React/Next.js · AWS · AI",
-  bio: "AI-oriented Full-Stack Developer who uses GPT-5, Claude Sonnet, ChatGPT, Cursor, Codex and other coding agents as engineering multipliers—while verifying assumptions, reviewing generated code, and shipping maintainable production software.",
+  role: "Product Owner · Full-Stack Engineer · Technical Lead",
+  bio: "Product Owner and Full-Stack Engineer leading digital products, development teams, and production software delivery across web and mobile platforms.",
   experience: "4+ years of professional experience",
   freelance: "Freelance",
   available: "Available",
@@ -30,18 +30,19 @@ export const DATA = {
     navbar: {
       home: "Home",
       about: "Experience",
+      experience: "Leadership",
       projects: "Selected Work",
       skills: "Technical Strengths",
       tech: "Portfolio",
       contact: "Contact",
     },
     hero: {
-      role: "Full-Stack Engineer · React/Next.js · AWS · AI",
+      role: "Product Owner · Full-Stack Engineer · Technical Lead",
       greeting: "Hello, I'm",
-      headline: "Full-Stack Engineer · React/Next.js · AWS · AI",
-      description: "I use AI coding agents as a practical engineering multiplier: understanding existing codebases, planning changes, generating and reviewing code, investigating bugs, and shipping reliable end-to-end features.\n\nMy foundation is full-stack development with React, Next.js, TypeScript, REST APIs, SQL, Laravel, Node.js, and React Native, with a focus on clean architecture, testing, performance, and maintainability.",
-      highlights: ["Remote-ready", "4+ years", "ES/EN"],
-      ctaHire: "Hire Me",
+      headline: "Product Owner & Full-Stack Engineer",
+      description: "I lead digital products from discovery to delivery, aligning business goals, user needs, and technical execution. I coordinate development teams while staying hands-on with architecture, implementation, debugging, and code quality.\n\nMy engineering foundation includes React, Next.js, TypeScript, REST APIs, SQL, Laravel, Node.js, React Native, AWS, and AI-assisted development.",
+      highlights: ["Product Ownership", "Technical Leadership", "ES/EN"],
+      ctaHire: "Let's build together",
       ctaProject: "View Projects",
       ctaCV: "Download CV",
       techTitle: "Modern Tech",
@@ -49,8 +50,8 @@ export const DATA = {
     },
     about: {
       title: "Experience Snapshot",
-      role: "AI Developer | Full-Stack Engineer",
-      description: "AI-oriented Full-Stack Developer with strong Front-End foundations and practical experience using AI coding agents throughout the software lifecycle: codebase discovery, solution design, implementation, debugging, refactoring, testing, and delivery.",
+      role: "Product Owner | Full-Stack Engineer",
+      description: "Product Owner and Full-Stack Engineer with experience leading multiple projects, coordinating development teams, translating business requirements into delivery plans, and contributing directly to architecture and implementation. I combine product thinking with hands-on engineering to ship reliable, maintainable software.",
       experience: "4+ years of professional experience",
       experienceLabel: "Experience",
       freelance: "Freelance",
@@ -61,7 +62,7 @@ export const DATA = {
       trusted: "Trusted by Innovative Teams"
     },
     skills: {
-      title: "Technical Strengths",
+      title: "Technical & Product Strengths",
       items: [
         {
           name: "React",
@@ -167,7 +168,7 @@ export const DATA = {
     },
 
     projects: {
-      title: "Selected Work",
+      title: "Selected Work & Product Delivery",
       technologies: "Technologies",
       overview: "Problem",
       keyResponsibilities: "My Role & What I Built",
@@ -294,8 +295,8 @@ export const DATA = {
 
     contact: {
       title: "Contact",
-      subtitle: "Open to remote full-time opportunities. Response time: within 24 hours.",
-      availability: "Open to remote full-time opportunities as a Full-Stack Developer.",
+      subtitle: "Open to remote opportunities in Product Ownership, Technical Leadership, and Full-Stack Engineering.",
+      availability: "Available to lead products, coordinate engineering teams, and build production-ready software.",
       contactMe: "Contact Me",
       downloadResume: "Download Resume",
       linkedin: "LinkedIn",
@@ -339,25 +340,26 @@ export const DATA = {
     },
     footer: {
       rights: "All rights reserved.",
-      role: "Full-Stack Engineer · React/Next.js · AWS · AI"
+      role: "Product Owner · Full-Stack Engineer · Technical Lead"
     }
   },
   es: {
     navbar: {
       home: "Inicio",
       about: "Experiencia",
+      experience: "Liderazgo",
       projects: "Trabajo Seleccionado",
       skills: "Fortalezas Técnicas",
       tech: "Portafolio",
       contact: "Contacto",
     },
     hero: {
-      role: "Ingeniero Full-Stack · React/Next.js · AWS · IA",
+      role: "Product Owner · Ingeniero Full-Stack · Líder Técnico",
       greeting: "Hola, soy",
-      headline: "Ingeniero Full-Stack · React/Next.js · AWS · IA",
-      description: "Construyo apps móviles rápidas y plataformas web escalables con arquitectura limpia, buena UX e impacto de negocio medible.",
-      highlights: ["Remoto", "4+ años", "ES/EN"],
-      ctaHire: "Contrátame",
+      headline: "Product Owner e Ingeniero Full-Stack",
+      description: "Lidero productos digitales desde el descubrimiento hasta la entrega, conectando objetivos de negocio, necesidades de usuario y ejecución técnica. Coordino equipos de desarrollo y sigo involucrado en arquitectura, implementación, debugging y calidad de código.\n\nMi base técnica incluye React, Next.js, TypeScript, APIs REST, SQL, Laravel, Node.js, React Native, AWS y desarrollo asistido por IA.",
+      highlights: ["Product Ownership", "Liderazgo Técnico", "ES/EN"],
+      ctaHire: "Construyamos juntos",
       ctaProject: "Ver Proyectos",
       ctaCV: "Descargar CV",
       techTitle: "Tecnología Moderna",
@@ -365,8 +367,8 @@ export const DATA = {
     },
     about: {
       title: "Resumen de Experiencia",
-      role: "Desarrollador Full-Stack",
-      description: "Desarrollador Full-Stack con un fuerte enfoque en Front-End, con experiencia liderando y estructurando soluciones front-end escalables para productos del mundo real. Me enfoco en arquitectura limpia, optimización de rendimiento y mantenibilidad a largo plazo, contribuyendo no solo con código sino también con toma de decisiones técnicas y colaboración en equipo.",
+      role: "Product Owner | Ingeniero Full-Stack",
+      description: "Product Owner e Ingeniero Full-Stack con experiencia liderando múltiples proyectos, coordinando equipos de desarrollo, convirtiendo necesidades de negocio en planes de entrega y participando directamente en arquitectura e implementación. Combino visión de producto con ingeniería práctica para entregar software confiable y mantenible.",
       experience: "4 años trabajando",
       experienceLabel: "Experiencia",
       freelance: "Freelance",
@@ -377,7 +379,7 @@ export const DATA = {
       trusted: "Con la confianza de equipos innovadores"
     },
     skills: {
-      title: "Fortalezas Técnicas",
+      title: "Fortalezas Técnicas y de Producto",
       items: [
         {
           name: "React",
@@ -483,7 +485,7 @@ export const DATA = {
     },
 
     projects: {
-      title: "Trabajo Seleccionado",
+      title: "Trabajo Seleccionado y Entrega de Producto",
       technologies: "Tecnologías",
       overview: "Descripción General",
       keyResponsibilities: "Responsabilidades Clave",
@@ -609,8 +611,8 @@ export const DATA = {
 
     contact: {
       title: "Contacto",
-      subtitle: "Abierto a oportunidades remotas full-time. Tiempo de respuesta: dentro de 24 horas.",
-      availability: "Disponible para oportunidades remotas de tiempo completo como Full-Stack Developer.",
+      subtitle: "Abierto a oportunidades remotas de Product Ownership, liderazgo técnico e ingeniería Full-Stack.",
+      availability: "Disponible para liderar productos, coordinar equipos de ingeniería y construir software listo para producción.",
       contactMe: "Contáctame",
       downloadResume: "Descargar CV",
       linkedin: "LinkedIn",
@@ -654,7 +656,7 @@ export const DATA = {
     },
     footer: {
       rights: "Todos los derechos reservados.",
-      role: "Ingeniero Full-Stack · React/Next.js · AWS · IA"
+      role: "Product Owner · Ingeniero Full-Stack · Líder Técnico"
     }
   }
 };
