@@ -30,7 +30,7 @@ export default function ProjectDetailModal({ project, onClose }: ProjectDetailMo
     const labels = isSpanish
         ? { problem: "Problema", role: "Mi rol", stack: "Stack completo", impact: "Impacto", backend: "Backend / arquitectura", links: "Enlaces", privateProject: "Proyecto privado / gubernamental", viewCode: "Ver código", liveDemo: "Demo" }
         : { problem: "Problem", role: "My role", stack: "Full stack", impact: "Impact", backend: "Backend / architecture", links: "Links", privateProject: "Private / government project", viewCode: "View code", liveDemo: "Live demo" };
-    const hasBackend = project.backendArchitecture || project.type === "web" || /api|backend|full-stack|pagos|payments/i.test(`${project.description} ${project.longDescription} ${project.role}`);
+    const hasBackend = project.backendArchitecture || project.type === "web" || /api|backend|full-stack|pagos|payments|gateway/i.test(`${project.description} ${project.longDescription} ${project.role}`);
 
     useEffect(() => {
         document.body.style.overflow = "hidden";

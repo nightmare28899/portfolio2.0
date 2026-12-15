@@ -26,9 +26,9 @@ export default function Hero() {
                         {t.hero.role}
                     </span>
                     <div className="flex flex-wrap gap-2 mb-5">
-                        <span className="text-xs md:text-sm px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300">Available for Remote Full-time</span>
-                        <span className="text-xs md:text-sm px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/30 text-cyan-300">4 years experience</span>
-                        <span className="text-xs md:text-sm px-3 py-1 rounded-full bg-violet-500/15 border border-violet-400/30 text-violet-300">Bilingual collaboration (ES/EN)</span>
+                        <span className="text-xs md:text-sm px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300">{language === "es" ? "Disponible para trabajo remoto" : "Available for remote full-time"}</span>
+                        <span className="text-xs md:text-sm px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/30 text-cyan-300">{language === "es" ? "4 años de experiencia" : "4 years of experience"}</span>
+                        <span className="text-xs md:text-sm px-3 py-1 rounded-full bg-violet-500/15 border border-violet-400/30 text-violet-300">{language === "es" ? "Colaboración bilingüe (ES/EN)" : "Bilingual collaboration (ES/EN)"}</span>
                     </div>
                     <h1 className="text-4xl md:text-6xl font-bold mb-4 leading-tight">
                         {language === "en"

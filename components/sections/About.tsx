@@ -9,7 +9,7 @@ import CompanyCarousel from "@/components/sections/CompanyCarousel";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function About() {
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
 
     return (
         <section id="about" className="py-20 bg-background relative overflow-hidden">
@@ -51,7 +51,7 @@ export default function About() {
                                     <Briefcase size={24} />
                                 </div>
                                 <div>
-                                    <h4 className="font-bold text-lg">4+ years of professional experience</h4>
+                                    <h4 className="font-bold text-lg">{language === "es" ? "Más de 4 años de experiencia profesional" : "4+ years of professional experience"}</h4>
                                     <p className="text-sm text-gray-500">{t.about.experienceLabel}</p>
                                 </div>
                             </div>
@@ -61,8 +61,8 @@ export default function About() {
                                     <User size={24} />
                                 </div>
                                 <div>
-                                    <h4 className="font-bold text-lg">Remote Full-time</h4>
-                                    <p className="text-sm text-gray-500">Open to remote full-time roles</p>
+                                    <h4 className="font-bold text-lg">{language === "es" ? "Tiempo completo remoto" : "Remote full-time"}</h4>
+                                    <p className="text-sm text-gray-500">{language === "es" ? "Disponible para roles remotos" : "Open to remote full-time roles"}</p>
                                 </div>
                             </div>
 

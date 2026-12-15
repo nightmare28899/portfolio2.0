@@ -87,6 +87,7 @@ export default function ProjectCard({ project, index, onClickAction }: { project
                                         <button
                                             key={idx}
                                             onClick={(e) => { e.preventDefault(); setCurrentImageIndex(idx); }}
+                                            aria-label={`${language === "es" ? "Ver imagen" : "View image"} ${idx + 1}`}
                                             className={`w-2 h-2 rounded-full transition-all ${idx === currentImageIndex ? "bg-primary w-4" : "bg-white/50"}`}
                                         />
                                     ))}
@@ -141,6 +142,7 @@ export default function ProjectCard({ project, index, onClickAction }: { project
                                     <button
                                         key={idx}
                                         onClick={(e) => { e.preventDefault(); setCurrentImageIndex(idx); }}
+                                        aria-label={`${language === "es" ? "Ver imagen" : "View image"} ${idx + 1}`}
                                         className={`w-2 h-2 rounded-full transition-all ${idx === currentImageIndex ? "bg-primary w-4" : "bg-white/50"}`}
                                     />
                                 ))}
