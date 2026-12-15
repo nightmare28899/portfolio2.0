@@ -19,6 +19,10 @@ export interface ProjectItem {
     role?: string;
     responsibilities?: string[];
     techStack?: string[];
+    problem?: string;
+    impact?: string;
+    backendArchitecture?: string;
+    privateLabel?: string;
 }
 
 export interface SkillItem {

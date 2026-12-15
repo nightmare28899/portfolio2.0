@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { useLanguage } from "@/context/LanguageContext";
 
 const experienceItems = [
   {
@@ -34,6 +35,18 @@ const experienceItems = [
 ];
 
 export default function ExperienceTimeline() {
+  const { language } = useLanguage();
+  const isSpanish = language === "es";
+  const title = isSpanish ? "Experiencia profesional" : "Professional Experience";
+  const description = isSpanish
+    ? "Trayectoria de trabajo orientado a producto en desarrollo web y móvil, con énfasis en arquitectura mantenible, entregas confiables e impacto de negocio."
+    : "Timeline of product-focused work across web and mobile development, with an emphasis on maintainable architecture, delivery reliability, and business impact.";
+  const items = isSpanish ? experienceItems.map((item) => ({
+    ...item,
+    role: item.role === "Full-Stack Developer" ? "Desarrollador Full-Stack" : "Ingeniero Mobile y Frontend",
+    company: item.company === "Government Digital Platforms (Michoacán)" ? "Plataformas Digitales Gubernamentales (Michoacán)" : "Productos Móviles de Consumo",
+    responsibilities: item.responsibilities.map((point) => point === "Built and maintained business-critical platforms used by public institutions." ? "Construí y mantuve plataformas críticas para instituciones públicas." : point === "Developed cross-platform mobile applications with React Native and TypeScript." ? "Desarrollé aplicaciones móviles multiplataforma con React Native y TypeScript." : point),
+  })) : experienceItems;
   return (
     <section id="experience" className="py-20 bg-black/10">
       <div className="container mx-auto px-6">
@@ -44,15 +57,15 @@ export default function ExperienceTimeline() {
           viewport={{ once: true }}
           className="text-center mb-14"
         >
-          <h2 className="text-4xl font-bold mb-4">Professional Experience</h2>
+          <h2 className="text-4xl font-bold mb-4">{title}</h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
-            Timeline of product-focused work across web and mobile development, with an emphasis on maintainable architecture, delivery reliability, and business impact.
+            {description}
           </p>
           <div className="w-20 h-1 bg-primary mx-auto rounded-full mt-6" />
         </motion.div>
 
         <div className="space-y-8">
-          {experienceItems.map((item, index) => (
+          {items.map((item, index) => (
             <motion.article
               key={`${item.role}-${index}`}
               initial={{ opacity: 0, y: 20 }}
@@ -67,12 +80,12 @@ export default function ExperienceTimeline() {
               </div>
               <p className="text-primary font-medium mb-4">{item.company}</p>
 
-              <h4 className="font-semibold mb-2">Responsibilities</h4>
+              <h4 className="font-semibold mb-2">{isSpanish ? "Responsabilidades" : "Responsibilities"}</h4>
               <ul className="list-disc pl-6 text-gray-300 space-y-1 mb-4">
                 {item.responsibilities.map((point) => <li key={point}>{point}</li>)}
               </ul>
 
-              <h4 className="font-semibold mb-2">Key achievements</h4>
+              <h4 className="font-semibold mb-2">{isSpanish ? "Logros clave" : "Key achievements"}</h4>
               <ul className="list-disc pl-6 text-gray-300 space-y-1">
                 {item.achievements.map((point) => <li key={point}>{point}</li>)}
               </ul>

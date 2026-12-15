@@ -332,7 +332,7 @@ export const DATA = {
     },
     footer: {
       rights: "All rights reserved.",
-      role: "Software Engineer"
+      role: "Full-Stack Engineer · React/Next.js · AWS · AI"
     }
   },
   es: {
@@ -640,7 +640,7 @@ export const DATA = {
     },
     footer: {
       rights: "Todos los derechos reservados.",
-      role: "Ingeniero de Software"
+      role: "Ingeniero Full-Stack · React/Next.js · AWS · IA"
     }
   }
 };

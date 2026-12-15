@@ -34,7 +34,7 @@ export default function About() {
                         className="space-y-6"
                     >
                         <h3 className="text-2xl md:text-3xl font-bold leading-tight">
-                            {t.hero.greeting} <span className="text-primary">{PERSONAL_INFO.name}</span>, a {t.about.role}
+                            {t.hero.greeting} <span className="text-primary">{PERSONAL_INFO.name}</span>, {t.about.role}
                         </h3>
                         <div className="flex flex-wrap gap-2">
                             <span className="text-xs px-3 py-1 rounded-full bg-primary/15 border border-primary/30 text-primary">React Native</span>

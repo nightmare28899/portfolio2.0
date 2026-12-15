@@ -7,6 +7,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { FiGithub } from "react-icons/fi";
 import { type ProjectItem } from "@/lib/types";
 import { getTechIcon } from "./TechIcons";
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function ProjectCard({ project, index, onClickAction }: { project: ProjectItem; index: number; onClickAction: () => void }) {
     const images = [
@@ -20,10 +21,14 @@ export default function ProjectCard({ project, index, onClickAction }: { project
     const [currentImageIndex, setCurrentImageIndex] = useState(0);
     const [isHovered, setIsHovered] = useState(false);
     const [showAllTags, setShowAllTags] = useState(false);
+    const { language } = useLanguage();
     const projectTitleHref = project.titleLink ?? project.demo ?? project.github;
     const projectCardDescription = project.type === "web"
         ? project.longDescription ?? project.description
         : project.description;
+    const labels = language === "es"
+        ? { problem: "Problema", role: "Mi rol", stack: "Stack completo", impact: "Impacto", showMore: "Mostrar stack completo", showLess: "Ocultar stack completo" }
+        : { problem: "Problem", role: "My role", stack: "Full stack", impact: "Impact", showMore: "Show full stack", showLess: "Hide full stack" };
 
     useEffect(() => {
         if (!isHovered && images.length > 1) {
@@ -44,6 +49,10 @@ export default function ProjectCard({ project, index, onClickAction }: { project
             onMouseEnter={() => setIsHovered(true)}
             onMouseLeave={() => setIsHovered(false)}
             onClick={onClickAction}
+            onKeyDown={(event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); onClickAction(); } }}
+            role="button"
+            tabIndex={0}
+            aria-label={`${language === "es" ? "Ver detalles de" : "View details for"} ${project.title}`}
         >
             <div className={`relative w-full ${project.type === "mobile" ? "bg-gray-900 p-8 flex items-center justify-center min-h-[400px]" : "h-64 overflow-hidden"}`}>
 
@@ -185,15 +194,17 @@ export default function ProjectCard({ project, index, onClickAction }: { project
                     )}
                 </h3>
 
+                <p className="text-xs uppercase tracking-wider text-gray-500 mb-1">{labels.problem}</p>
                 <p className={`text-gray-400 text-sm mb-3 ${project.type === "web" ? "line-clamp-4" : "line-clamp-3"}`}>
                     {projectCardDescription}
                 </p>
 
                 {project.role && (
-                    <p className="text-xs text-primary/90 mb-3 font-medium">Role: {project.role}</p>
+                    <p className="text-xs text-primary/90 mb-3 font-medium"><span className="text-gray-500">{labels.role}:</span> {project.role}</p>
                 )}
 
-                <div className="flex flex-wrap gap-2 mt-auto">
+                <p className="text-xs uppercase tracking-wider text-gray-500 mb-2">{labels.stack}</p>
+                <div className="flex flex-wrap gap-2">
                     {(showAllTags ? project.tags : project.tags.slice(0, 3)).map((tag) => (
                         <span key={tag} className="text-xs px-2 py-1 rounded-md bg-white/5 border border-white/5 text-gray-300 flex items-center gap-1.5">
                             {getTechIcon(tag)}
@@ -209,10 +220,19 @@ export default function ProjectCard({ project, index, onClickAction }: { project
                             }}
                             className="text-xs px-2 py-1 rounded-md bg-white/5 border border-white/5 text-gray-300 hover:bg-white/10 hover:text-white transition-colors cursor-pointer"
                         >
-                            +{project.tags.length - 3}
+                            {labels.showMore} (+{project.tags.length - 3})
+                        </button>
+                    )}
+                    {showAllTags && project.tags.length > 3 && (
+                        <button
+                            onClick={(e) => { e.preventDefault(); e.stopPropagation(); setShowAllTags(false); }}
+                            className="text-xs px-2 py-1 rounded-md bg-white/5 border border-white/5 text-gray-300 hover:bg-white/10 hover:text-white transition-colors cursor-pointer"
+                        >
+                            {labels.showLess}
                         </button>
                     )}
                 </div>
+                <p className="text-xs text-gray-500 mt-4">{labels.impact}: <span className="text-gray-400">{project.impact ?? "[TODO: add measurable impact without inventing numbers]"}</span></p>
             </div>
         </motion.div>
     );

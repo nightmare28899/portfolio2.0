@@ -6,7 +6,14 @@ import { Cloud, Globe, Database, Server, Layout, Workflow } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function TechInfrastructure() {
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
+
+    const backendTech = [
+        { name: "Node.js", desc: language === "es" ? "Servicios backend y APIs orientados a producción." : "Production-oriented backend services and APIs." },
+        { name: "Laravel", desc: language === "es" ? "Arquitectura de aplicaciones y APIs empresariales." : "Application architecture and enterprise APIs." },
+        { name: "SQL", desc: language === "es" ? "Modelado, consultas y persistencia de datos." : "Data modeling, querying, and persistence." },
+        { name: "REST / GraphQL", desc: language === "es" ? "Contratos de datos claros entre frontend y backend." : "Clear data contracts between frontend and backend." },
+    ];
 
     const frontendTech = [
         {
@@ -94,6 +101,22 @@ export default function TechInfrastructure() {
                         transition={{ duration: 0.6 }}
                         viewport={{ once: true }}
                     >
+                        <h3 className="text-2xl font-bold mb-6 flex items-center gap-3 text-white">
+                            <Server className="text-accent" />
+                            {language === "es" ? "Backend y APIs" : "Backend & APIs"}
+                        </h3>
+                        <p className="text-gray-400 mb-8">{language === "es" ? "La misma atención a arquitectura, datos y contratos de servicio." : "The same engineering focus applied to architecture, data, and service contracts."}</p>
+                        <div className="grid sm:grid-cols-2 gap-4 mb-10">
+                            {backendTech.map((tech) => (
+                                <motion.div key={tech.name} whileHover={{ y: -5 }} className="group glass-card p-4 rounded-xl border border-white/5 transition-all duration-300 hover:bg-accent/5 hover:border-accent/20">
+                                    <div className="flex items-center gap-3 mb-3">
+                                        <div className="p-2 bg-white/5 rounded-lg"><Server className="w-6 h-6 text-accent" aria-hidden="true" /></div>
+                                        <h4 className="font-bold text-white group-hover:text-accent transition-colors">{tech.name}</h4>
+                                    </div>
+                                    <p className="text-xs text-gray-400 leading-relaxed">{tech.desc}</p>
+                                </motion.div>
+                            ))}
+                        </div>
                         <h3 className="text-2xl font-bold mb-6 flex items-center gap-3 text-white">
                             <Layout className="text-primary" />
                             {t.techInfrastructure.frontend.title}
